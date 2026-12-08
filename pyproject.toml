@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mockforge"
+version = "1.0.0"
+description = "Local API mock server and contract-testing toolkit — Python standard library only"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio" }]
+requires-python = ">=3.10"
+keywords = ["mock-server", "api-testing", "contract-testing", "devtools"]
+
+[project.scripts]
+mockforge = "mockforge.cli:main"
+
+[tool.setuptools]
+packages = ["mockforge"]
